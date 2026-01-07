@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===============================
+   Disable Browser Password Eye
+   =============================== */
+
+/* Chrome, Edge, Safari */
+input[type="password"]::-webkit-credentials-auto-fill-button,
+input[type="password"]::-webkit-password-toggle-button {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Microsoft Edge */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+    display: none !important;
+}
+
+/* Firefox */
+input[type="password"] {
+    appearance: none;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+}
